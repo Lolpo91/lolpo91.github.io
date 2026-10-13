@@ -942,3 +942,5 @@ indexexchange.com, 219174, RESELLER, 50b1c356f2c5c8fc
 growone.sg, 108b7d5328f7442cd7e19c4463d7ff8d, RESELLER
 bigo.sg, q9hk29ki8d, RESELLER
 pubnative.net, 1018294, RESELLER, d641df8625486a7b
+
+facebook.com, 1382804487269192, DIRECT, c3e20eee3f780d68
